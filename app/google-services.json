@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "72235485279",
+    "project_id": "moneycrabfb",
+    "storage_bucket": "moneycrabfb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:72235485279:android:3739ac03412c4c3a2433ea",
+        "android_client_info": {
+          "package_name": "edu.udb.sv.moneycrab"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA1fiaNvuoiGTVWUwy7LyxtYL33S2yq6NU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
